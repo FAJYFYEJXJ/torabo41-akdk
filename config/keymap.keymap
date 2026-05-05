@@ -55,9 +55,9 @@
     combos {
         compatible = "zmk,combos";
 
-        // 言語切り替え (14 15 = LANG1, 20 21 = LANG2)
-        combo_lang1 { timeout-ms = <30>; key-positions = <14 15>; bindings = <&kp LANG1>; layers = <L_DEF L_QWE L_NUM>; };
-        combo_lang2 { timeout-ms = <30>; key-positions = <20 21>; bindings = <&kp LANG2>; layers = <L_DEF L_QWE L_NUM>; };
+        // 言語切り替え (14 15 = LANG2, 20 21 = LANG1)
+        combo_lang1 { timeout-ms = <30>; key-positions = <14 15>; bindings = <&kp LANG2>; layers = <L_DEF L_QWE L_NUM>; };
+        combo_lang2 { timeout-ms = <30>; key-positions = <20 21>; bindings = <&kp LANG1>; layers = <L_DEF L_QWE L_NUM>; };
 
         // レイヤー切り替え
         combo_to_qwerty { timeout-ms = <60>; key-positions = <14 15 16>; bindings = <&to L_QWE>; layers = <L_DEF>; };
